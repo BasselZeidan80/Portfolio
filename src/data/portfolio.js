@@ -1,0 +1,237 @@
+// ─────────────────────────────────────────────
+//  data/portfolio.js  —  Edit this file to
+//  customize ALL content on the portfolio.
+// ─────────────────────────────────────────────
+
+export const personal = {
+  name:       'Bassel Ahmed Zeidan',
+  shortName:  'Bassel',
+  initials:   'BZ',
+  title:      'Senior Quality Engineer',
+  subtitle:   'QA Automation · Frontend Engineering',
+  location:   'Giza, Egypt 🇪🇬',
+  email:      'BasselZeidan80@gmail.com',
+  phone:      '+20 115 215 4173',
+  github:     'https://github.com/BasselZeidan80',
+  linkedin:   'https://linkedin.com/in/bassel-zeidan80',
+  languages:  ['Arabic (Native)', 'English (C1)'],
+  bio: [
+    `I'm a <strong>Senior QA Automation Engineer</strong> based in <span class="text-cyan">Giza, Egypt</span>, with 7 years of experience ensuring software doesn't just work — it works <strong>flawlessly, at scale, every time.</strong>`,
+    `My journey started in <strong>frontend development</strong>, where I built responsive web applications with React and Next.js. That deep product empathy makes me a different kind of QA engineer — one who understands the code behind every button click.`,
+    `Today I lead test automation at <strong>VOIS Egypt</strong> and <strong>Amana Capital</strong>, building frameworks with Playwright, Appium, and K6 that power CI/CD pipelines for markets in Germany, Dubai, and the USA.`,
+  ],
+  stats: [
+    { value: 7,  suffix: '+', label: 'Years Experience' },
+    { value: 10, suffix: '+', label: 'Projects Shipped' },
+    { value: 5,  suffix: '',  label: 'Certifications' },
+  ],
+}
+
+export const skillCategories = [
+  {
+    id:      'qa',
+    icon:    '🔬',
+    name:    'QA Automation',
+    desc:    'End-to-end, API, mobile & performance testing with enterprise-grade reporting.',
+    color:   'cyan',
+    skills:  [
+      'Playwright', 'Cypress.js', 'Appium', 'Mocha / Chai',
+      'REST Assured', 'K6 Load Testing', 'BrowserStack',
+      'Allure Reports', 'SparkReporter', 'Postman',
+      'Selenium', 'Test Case Design', 'Bug Reporting',
+    ],
+  },
+  {
+    id:      'fe',
+    icon:    '⚡',
+    name:    'Frontend Engineering',
+    desc:    'Building responsive, performant interfaces from pixel to production.',
+    color:   'purple',
+    skills:  [
+      'JavaScript (ES6+)', 'React.js', 'Next.js', 'Node.js',
+      'Express.js', 'HTML5 / CSS3', 'REST APIs', 'GraphQL',
+      'Java', 'SQL',
+    ],
+  },
+  {
+    id:      'tools',
+    icon:    '🛰️',
+    name:    'DevOps & Monitoring',
+    desc:    'CI/CD pipelines, observability stacks, and version control.',
+    color:   'green',
+    skills:  [
+      'CI/CD Pipelines', 'GitHub / GitLab', 'Elastic Search',
+      'Graylog', 'Azure DevOps', 'Data Visualization',
+      'Analysis & Reporting',
+    ],
+  },
+]
+
+export const experience = [
+  {
+    id:       'vois',
+    role:     'Senior QA & Automation Engineer',
+    company:  'VOIS Egypt',
+    location: 'Egypt · Germany Market',
+    period:   'Jan 2025 — Present',
+    color:    'cyan',
+    points: [
+      'Lead testing across multiple digital transformation projects ensuring scalability and performance',
+      'Designed and implemented automated UI & API test frameworks that accelerated regression cycles',
+      'Integrated automation into CI/CD pipelines enabling faster, more reliable releases',
+      'Conducted performance testing and monitoring for high-traffic production applications',
+      'Collaborated with cross-functional teams (Devs, BAs, POs) to resolve defects',
+    ],
+    tags: ['Playwright', 'CI/CD', 'Performance Testing', 'API Testing'],
+  },
+  {
+    id:       'amana',
+    role:     'Senior QA & Automation Engineer',
+    company:  'Amana Capital',
+    location: 'Dubai & USA',
+    period:   'Jul 2024 — Present',
+    color:    'purple',
+    points: [
+      'Responsible for testing the Amana Invest App — real-time mobile & web investment platform',
+      'Automated E2E UI scenarios with Appium (mobile) and Playwright (web)',
+      'Automated API testing using Mocha/Chai.js and Rest Assured (Java)',
+      'Conducted K6 stress testing to ensure system scalability under load',
+      'Integrated Allure & SparkReporter for data visualization test reports',
+      'Worked with product owners to align testing with business requirements (ISTQB)',
+    ],
+    tags: ['Appium', 'K6', 'Mocha/Chai', 'REST Assured', 'Allure'],
+  },
+  {
+    id:       'jatdev',
+    role:     'Senior QA & Automation Engineer + Trainer',
+    company:  'JatDev',
+    location: 'Fifth Settlement, Cairo',
+    period:   'Jan 2022 — Sep 2024',
+    color:    'green',
+    points: [
+      'Conducted JavaScript & Playwright training sessions for QA teams with hands-on guidance',
+      'Tested and validated SpaceJat, DriveJat, WebJat, KeyJat, HDB across web and mobile',
+      'Automated E2E scenarios with Selenium & Playwright; APIs with Mocha/Chai & REST Assured',
+      'Led K6 stress testing strategy across all APIs; built Allure & SparkReporter integrations',
+      'Produced data visualization summaries for executive-level test reporting',
+    ],
+    tags: ['Selenium', 'Playwright', 'Trainer', 'K6', 'Reporting'],
+  },
+  {
+    id:       'route',
+    role:     'Frontend Developer',
+    company:  'Route',
+    location: 'Maadi, Cairo',
+    period:   'Jan 2020 — Feb 2022',
+    color:    'gold',
+    points: [
+      'Built responsive, user-friendly web interfaces using HTML, CSS, and JavaScript',
+      'Developed scalable web applications using React.js and Next.js',
+      'Integrated RESTful and GraphQL APIs; collaborated with back-end teams',
+      'Focused on UI/UX implementation, cross-browser compatibility, and performance',
+    ],
+    tags: ['React.js', 'Next.js', 'JavaScript', 'REST APIs', 'GraphQL'],
+  },
+]
+
+export const projects = [
+  {
+    id:      'mhv',
+    icon:    '📡',
+    name:    'MHV Sales Agent Portal',
+    type:    'QA Automation',
+    color:   'cyan',
+    desc:    'Validated complex sales flows, order creation, and customer onboarding pipelines with automated API and UI tests for the German telecommunications market.',
+    tags:    ['Playwright', 'API Testing', 'VOIS Germany'],
+    period:  '2025',
+  },
+  {
+    id:      'osl',
+    icon:    '🔍',
+    name:    'OSL — Order Surveillance',
+    type:    'QA Automation',
+    color:   'cyan',
+    desc:    'Built test automation and monitoring infrastructure to track order flows, detect agent abuse/misuse, and enforce compliance with business rules at scale.',
+    tags:    ['Monitoring', 'Compliance Testing', 'VOIS Germany'],
+    period:  '2025',
+  },
+  {
+    id:      'amana-invest',
+    icon:    '📈',
+    name:    'Amana Invest App',
+    type:    'Investment',
+    color:   'gold',
+    desc:    'Mobile & web investment platform with real-time market data, portfolio tracking, and secure trading. Full automation: UI (Appium/Playwright), APIs, and K6 stress testing.',
+    tags:    ['Appium', 'Playwright', 'K6', 'REST Assured'],
+    period:  '2024 — Present',
+    featured: true,
+  },
+  {
+    id:      'path',
+    icon:    '👤',
+    name:    'Path Recruitment App',
+    type:    'E2E Testing',
+    color:   'purple',
+    desc:    'End-to-end testing for candidate onboarding, profile management, and workflow automation for the VOIS Germany hiring pipeline.',
+    tags:    ['E2E Testing', 'Workflow', 'VOIS'],
+    period:  '2025',
+  },
+  {
+    id:      'spacejat',
+    icon:    '💬',
+    name:    'SpaceJat Platform',
+    type:    'Communication',
+    color:   'purple',
+    desc:    'Communication platform with automated testing suite powered by Mocha, managing WebSocket signals and automating HTTP API testing.',
+    tags:    ['Mocha/Chai', 'WebSocket', 'HTTP APIs'],
+    period:  '2022 — Present',
+  },
+  {
+    id:      'drivejat',
+    icon:    '☁️',
+    name:    'DriveJat',
+    type:    'Storage',
+    color:   'cyan',
+    desc:    'Personal and shared file storage integrated with SpaceJat. Automated media uploads using REST Assured, ensuring robust API functionality for file upload workflows.',
+    tags:    ['REST Assured', 'File Upload APIs', 'Java'],
+    period:  '2023 — Present',
+  },
+  {
+    id:      'hdb',
+    icon:    '🏦',
+    name:    'HDB Bank Project',
+    type:    'Banking',
+    color:   'green',
+    desc:    'Banking system managing reservation units and lands, with a dashboard for monitoring visits, streamlining processes for customers and bank staff.',
+    tags:    ['Dashboard Testing', 'Banking', 'Playwright'],
+    period:  '2023 — Present',
+  },
+  {
+    id:      'ecommerce',
+    icon:    '🛒',
+    name:    'E-Commerce App',
+    type:    'Frontend',
+    color:   'purple',
+    desc:    'Full e-commerce platform built from scratch with React.js — authentication, product listings, cart, and clean component architecture following SOLID principles.',
+    tags:    ['React.js', 'SOLID', 'Auth'],
+    period:  '2023',
+    github:  'https://github.com/BasselZeidan80/ecommerce-project',
+  },
+]
+
+export const certifications = [
+  { icon: '🏆', name: 'Automation Testing Certification', org: 'QA Cart',      year: '2023' },
+  { icon: '⚡', name: 'REST Assured Automation',          org: 'QA Cart',      year: '2024' },
+  { icon: '🎓', name: 'Frontend Development Diploma',     org: 'Route Academy', year: '2023' },
+  { icon: '🔧', name: 'Backend Development Diploma',      org: 'Route Academy', year: '2024' },
+  { icon: '📋', name: 'Manual Testing',                   org: 'QA Cart / NTI', year: '2023' },
+]
+
+export const navLinks = [
+  { label: 'About',      href: 'about' },
+  { label: 'Skills',     href: 'skills' },
+  { label: 'Experience', href: 'experience' },
+  { label: 'Projects',   href: 'projects' },
+  { label: 'Certs',      href: 'certifications' },
+  { label: 'Contact',    href: 'contact' },
+]
